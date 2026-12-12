@@ -1,0 +1,12 @@
+# 依赖与构建产物
+node_modules/
+dist/
+
+# 无头浏览器与本地动态库 sysroot（体积大，按需重建；见 tools/setup-browser.sh）
+chrome/
+chrome-headless-shell/
+sysroot/
+
+# 杂项
+*.log
+.DS_Store

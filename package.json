@@ -1,0 +1,20 @@
+{
+  "name": "puppet-truck-shuttle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "木偶剧团巡演车调度：班车目录 / 沿途装载图 / 领笺窗口（离线可运行 · 双计法实时对账 · 无头 Chrome 验收）",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "serve": "node tools/serve.mjs",
+    "test": "npm run test:engine && npm run test:live && npm run test:e2e",
+    "test:engine": "node tests/engine.test.mjs",
+    "test:live": "node tests/live.test.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "verify": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "puppeteer": "^26.1.0"
+  }
+}
